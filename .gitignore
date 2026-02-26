@@ -1,0 +1,4 @@
+# .gitignore 파일 내용
+.streamlit/secrets.toml
+__pycache__/
+.env
